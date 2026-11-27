@@ -1,0 +1,6 @@
+{
+  "name": "Handwritten Digit Recognition System",
+  "description": "Transform your handwritten digits into intelligent predictions using AI, Deep Learning, and a trained Convolutional Neural Network (CNN) on the MNIST dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
